@@ -1,6 +1,3 @@
-CPCL Driver
-==============
-
 This page provides a place to discuss/plan the CPCL driver in LPrint.
 
 
