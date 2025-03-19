@@ -1,6 +1,3 @@
-DYMO Driver
-===========
-
 This page provides a place to discuss/plan the DYMO driver in LPrint.
 
 
