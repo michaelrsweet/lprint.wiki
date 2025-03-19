@@ -1,6 +1,3 @@
-TSPL Driver
-===========
-
 This page provides a place to discuss/plan the TSPL driver in LPrint.
 
 
