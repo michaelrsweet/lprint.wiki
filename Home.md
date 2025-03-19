@@ -1,5 +1,9 @@
-Development Pages
-=================
+Base/Common Stuff:
+
+- [Dither Algorithm](Dither-Algorithm)
+- [Media UI](Media-UI)
+
+Driver Pages:
 
 - [Brother Driver](Brother-Driver)
 - [CPCL Driver](CPCL-Driver)
