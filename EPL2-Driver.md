@@ -1,6 +1,3 @@
-EPL2 Driver
-===========
-
 This page provides a place to discuss/plan the EPL2 driver in LPrint.
 
 
