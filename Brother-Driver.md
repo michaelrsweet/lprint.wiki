@@ -1,6 +1,3 @@
-Brother Driver
-==============
-
 This page provides a place to discuss/plan the Brother driver in LPrint.
 
 
