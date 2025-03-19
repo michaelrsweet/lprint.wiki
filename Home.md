@@ -2,6 +2,7 @@ Base/Common Stuff:
 
 - [Dither Algorithm](Dither-Algorithm)
 - [Media UI](Media-UI)
+- [Packbits Compression](Packbits-Compression)
 
 Driver Pages:
 
