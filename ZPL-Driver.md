@@ -1,6 +1,3 @@
-ZPL Driver
-==========
-
 This page provides a place to discuss/plan the ZPL driver in LPrint.
 
 
