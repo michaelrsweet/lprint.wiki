@@ -1,0 +1,1 @@
+LPrint provides a custom media chooser that allows users to configure one or more custom label sizes for a printer.
