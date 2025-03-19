@@ -1,6 +1,3 @@
-Seiko Driver
-============
-
 This page provides a place to discuss/plan the Seiko driver in LPrint.
 
 
