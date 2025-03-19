@@ -4,6 +4,13 @@ Brother Driver
 This page provides a place to discuss/plan the Brother driver in LPrint.
 
 
+Files
+-----
+
+- "lprint-brother.c": Driver code
+- "lprint-brother.h": Driver name, make/model, and IEEE-1284 device ID strings
+
+
 ESC i K <n> "Advanced Settings" Command
 ---------------------------------------
 
