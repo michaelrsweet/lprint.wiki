@@ -1,5 +1,6 @@
 Base/Common Stuff:
 
+- [How To Add a Driver](How-To-Add-a-Driver)
 - [Dither Algorithm](Dither-Algorithm)
 - [Media UI](Media-UI)
 - [PackBits Compression](PackBits-Compression)
