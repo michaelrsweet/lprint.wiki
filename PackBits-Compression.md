@@ -1,7 +1,4 @@
-LPrint provides a pair of functions that implement the classic PackBits compression algorithm as defined in many places, including at <https://en.wikipedia.org/wiki/PackBits>:
-
-- [`lprintPackBitsAlloc`](#lprintpackbitsalloc): Allocate an output buffer large enough for a given input.
-- [`lprintPackBitsCompress`](#lprintpackbitscompress): Compress an input buffer.
+LPrint provides a pair of functions that implement the classic PackBits compression algorithm as defined in many places, including at <https://en.wikipedia.org/wiki/PackBits>.
 
 Sources:
 
@@ -11,6 +8,12 @@ Sources:
 
 API
 ===
+
+The PackBits API consists of two functions:
+
+- [`lprintPackBitsAlloc`](#lprintpackbitsalloc): Allocate an output buffer large enough for a given input.
+- [`lprintPackBitsCompress`](#lprintpackbitscompress): Compress an input buffer.
+
 
 lprintPackBitsAlloc
 -------------------
