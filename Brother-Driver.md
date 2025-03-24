@@ -32,8 +32,8 @@ Commands
 
 
 
-ESC i K <n> "Set Advanced Settings" Command
--------------------------------------------
+`ESC i K <n>` "Set Advanced Settings" Command
+---------------------------------------------
 
 `<n>` is a single byte bitfield.
 
@@ -63,8 +63,8 @@ Resolutions:
 | All other QL-series                                  | 300dpi     | 300dpi |
 
 
-ESC i M <n> "Set Each Mode" Command
------------------------------------
+`ESC i M <n>` "Set Each Mode" Command
+-------------------------------------
 
 `<n>` is a single byte whose bits are:
 
@@ -74,8 +74,8 @@ ESC i M <n> "Set Each Mode" Command
 When “auto cut” is specified, the "ESC i A <n>" command is valid.
 
 
-ESC i S "Query Status" Command
-------------------------------
+`ESC i S` "Query Status" Command
+--------------------------------
 
 Returns a 32-bit buffer of status information:
 
@@ -310,16 +310,16 @@ Text colors:
 - 0xff: Incompatible
 
 
-ESC i d <n1..2> "Set Margins" Command
--------------------------------------
+`ESC i d <n1..2>` "Set Margins" Command
+---------------------------------------
 
 n = n1 + 256 * n2
 
 Use 0 for die-cut labels, 35 for continuous tape on QL-550/560/570/580N/700.
 
 
-ESC i z <n1..10> "Set Print Information" Command
-------------------------------------------------
+`ESC i z <n1..10>` "Set Print Information" Command
+--------------------------------------------------
 
 Bytes are as follows:
 
@@ -342,22 +342,22 @@ Information bits:
 - 0x80: Recover (always on)
 
 
-M <n> "Set Compression Mode" Command
-------------------------------------
+`M <n>` "Set Compression Mode" Command
+--------------------------------------
 
 "n" is 0 for uncompressed and 2 for PackBits compression.
 
 PackBits is supported by all but QL-500/550/560/570/700/800.
 
 
-g <00> <n> <d1..n> QL-Series "Raster Graphics Transfer" Command
----------------------------------------------------------------
+`g <00> <n> <d1..n>` QL-Series "Raster Graphics Transfer" Command
+-----------------------------------------------------------------
 
 "d1..n" are the bytes for the current line.
 
 
-g <n1..2> <d1..n> PT-Series "Raster Graphics Transfer" Command
---------------------------------------------------------------
+`g <n1..2> <d1..n>` PT-Series "Raster Graphics Transfer" Command
+----------------------------------------------------------------
 
 n = n1 + n2 * 256 (number of bytes)
 
