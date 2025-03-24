@@ -347,7 +347,7 @@ M <n> "Set Compression Mode" Command
 
 "n" is 0 for uncompressed and 2 for PackBits compression.
 
-PackBits is supported by QL-580N/650TD/1050/1060N.
+PackBits is supported by all but QL-500/550/560/570/700/800.
 
 
 g <00> <n> <d1..n> QL-Series "Raster Graphics Transfer" Command
