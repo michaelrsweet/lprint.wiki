@@ -123,8 +123,8 @@ Returns a 32-bit buffer of status information:
 Series/Model codes:
 
 - "0O" (<304F>): QL-500/550
-- "0Q" (<3051>): QL-650TD
 - "0P" (<3050>): QL-1050
+- "0Q" (<3051>): QL-650TD
 - "0d" (<3064>): PT-H500
 - "0e" (<3065>): PT-E500
 - "0f" (<3066>): PT-E550W
