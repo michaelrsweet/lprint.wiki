@@ -35,33 +35,22 @@ Commands
 ESC i K <n> "Set Advanced Settings" Command
 -------------------------------------------
 
-`<n>` is a single byte whose bits are:
+`<n>` is a single byte bitfield.
 
-PT-series:
+PT-series bits:
 
-| Bit | Description                                                    |
-| --- | -------------------------------------------------------------- |
-|  0  | 1 = draft printing, 0 = normal printing (PT-P900/P900W/P950NW) |
-|  1  | Not used                                                       |
-|  2  | 1 = half cut, 0 = full cut (all but PT-P710BT)                 |
-|  3  | 1 = cut at end, 0 = no cut                                     |
-|  4  | 1 = special tape being used, 0 = normal tape                   |
-|  5  | Not used                                                       |
-|  6  | 1 = high resolution, 0 = normal (see below)                    |
-|  7  | 1 = don't clear expansion buffer, 0 = clear buffer             |
+- 0x01: Draft printing (PT-P900/P900W/P950NW)
+- 0x04: Half cut instead of full cut (all but PT-P710BT)
+- 0x08: Cut at end
+- 0x10: Special tape being used
+- 0x40: High resolution mode
+- 0x80: Don't clear expansion buffer
 
 QL-series;
 
-| Bit | Description                                                         |
-| --- | ------------------------------------------------------------------- |
-|  0  | 1 = two-color printing, 0 = one-color printing (QL-800/810W/820NWB) |
-|  1  | Not used                                                            |
-|  2  | Not used                                                            |
-|  3  | 1 = cut at end, 0 = no cut                                          |
-|  4  | Not used                                                            |
-|  5  | Not used                                                            |
-|  6  | 1 = high resolution, 0 = normal (see below)                         |
-|  7  | Not used                                                            |
+- 0x01: Two-color printing (QL-800/810W/820NWB)
+- 0x08: Cut at end
+- 0x40: High resolution
 
 Resolutions:
 
@@ -77,7 +66,7 @@ Resolutions:
 ESC i M <n> "Set Each Mode" Command
 -----------------------------------
 
-"n" bits:
+`<n>` is a single byte whose bits are:
 
 - 0x40: Auto cut
 - 0x80: Mirror printing (PT-series)
