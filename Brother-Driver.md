@@ -11,24 +11,24 @@ Files
 Commands
 ========
 
-| Command            | Description                                              |
-| ------------------ | -------------------------------------------------------- |
-| <00>               | Invalidate (128 or more bytes)                           |
-| <0C>               | Print command                                            |
-| <1A>               | Print command with feeding                               |
-| <1B> @             | Reset                                                    |
-| <1B> i A <n>       | Set page number for "cut every"                          |
-| <1B> i K <n>       | Set advanced settings                                    |
-| <1B> i M <n>       | Set each mode                                            |
-| <1B> i S           | Query status (all but PT-E550W/PT-P750W)                 |
-| <1B> i a <01>      | Set raster command mode                                  |
-| <1B> i d <n1..2>   | Set margins                                              |
-| <1B> i z <n1..10>  | Set print information                                    |
-| M <n>              | Set compression mode                                     |
-| Z                  | Zero raster graphics (all but QL-800)                    |
-| g <00> <n> <d1..n> | Raster graphics transfer (QL-Series)                     |
-| g <n1..2> <d1..n>  | Raster graphics transfer (PT-Series)                     |
-| w <c> <n> <d1..n>  | Two-color raster graphics transfer (QL-800/810W/820NWB)  |
+| Command              | Description                                              |
+| -------------------- | -------------------------------------------------------- |
+| `<00>`               | Invalidate (128 or more bytes)                           |
+| `<0C>`               | Print command                                            |
+| `<1A>`               | Print command with feeding                               |
+| `<1B> @`             | Reset                                                    |
+| `<1B> i A <n>`       | Set page number for "cut every"                          |
+| `<1B> i K <n>`       | Set advanced settings                                    |
+| `<1B> i M <n>`       | Set each mode                                            |
+| `<1B> i S`           | Query status (all but PT-E550W/PT-P750W)                 |
+| `<1B> i a <01>`      | Set raster command mode                                  |
+| `<1B> i d <n1..2>`   | Set margins                                              |
+| `<1B> i z <n1..10>`  | Set print information                                    |
+| `M <n>`              | Set compression mode                                     |
+| `Z`                  | Zero raster graphics (all but QL-800)                    |
+| `g <00> <n> <d1..n>` | Raster graphics transfer (QL-Series)                     |
+| `g <n1..2> <d1..n>`  | Raster graphics transfer (PT-Series)                     |
+| `w <c> <n> <d1..n>`  | Two-color raster graphics transfer (QL-800/810W/820NWB)  |
 
 
 
