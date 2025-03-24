@@ -77,10 +77,12 @@ Resolutions:
 ESC i M <n> "Set Each Mode" Command
 -----------------------------------
 
-Bit 6 Auto cut 1: Auto cut 0:No auto cut
-Bit 7 Mirror printing 1. Mirror printing 0. No mirror printing (PT-series)
+"n" bits:
 
-When “auto cut” is specified, the "<1B> i A <n>" command is valid.
+- 0x40: Auto cut
+- 0x80: Mirror printing (PT-series)
+
+When “auto cut” is specified, the "ESC i A <n>" command is valid.
 
 
 ESC i S "Query Status" Command
