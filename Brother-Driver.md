@@ -112,7 +112,8 @@ Response:
 | 23      | Expansion area                 | <00>                 |
 | 24      | Tape color                     | See below            |
 | 25      | Text color                     | See below            |
-| 26-31   | Reserved                       | <00>                 |
+| 26-29   | Hardware settings/info         | Undocumented         |
+| 30-31   | Reserved                       | <00>                 |
 
 
 Series/Model codes:
