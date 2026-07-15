@@ -29,6 +29,7 @@ Commands
 | `g <00> <n> <d1..n>` | Raster graphics transfer (QL-Series)                     |
 | `g <n1..2> <d1..n>`  | Raster graphics transfer (PT-Series)                     |
 | `w <c> <n> <d1..n>`  | Two-color raster graphics transfer (QL-800/810W/820NWB)  |
+| `<1B> i X G          | Query extended printer information                       |
 
 
 
@@ -76,8 +77,13 @@ When “auto cut” is specified, the "ESC i A <n>" command is valid.
 
 `ESC i S` "Query Status" Command
 --------------------------------
+Returns a 32-bit buffer of status information.
 
-Returns a 32-bit buffer of status information:
+The response can be read using a USB read (BULK IN) transfer. This must be retried a few times, it has been observed (on PT-E550W) that the first one or two reads return an empty response, followed by the proper response. If a response is returned, it seems to always be returned as a single read result.
+
+The PT-E550W/P750W/P710BT manual says that this status command is not supported by the PT-E550W and PT-P750W, but in practice it has been seen working on the PT-E550W, so the manual is probably wrong here.
+
+Response:
 
 | Byte(s) | Description                    | Value(s)             |
 | ------- | ------------------------------ | -------------------- |
@@ -362,3 +368,11 @@ PackBits is supported by all but QL-500/550/560/570/700/800.
 n = n1 + n2 * 256 (number of bytes)
 
 "d1..n" are the bytes for the current line.
+
+`ESC i X G` Query extended information command
+----------------------------------------------
+This causes the printer to return extended information in what looks like an ASCII-encoded INI-like format.
+
+Like the query status command, a few empty reads usually happen before actual data is returned. Since the data is too big to fit in a single USB transfer, it will be spread over multiple reads. There does not seem to be a clear end of response marker, but it seems that all responses will be filled USB packets (64-byte chunks for the PT-E550W) except for the last read, which can be shorter. It probably also works to read until an empty read happens.
+
+This command is not documented, but has been observed running the Brother PTouch Editor 5.x software, which sends the command to the printer on startup.
