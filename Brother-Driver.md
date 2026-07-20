@@ -29,7 +29,7 @@ Commands
 | `g <00> <n> <d1..n>` | Raster graphics transfer (QL-Series)                     |
 | `g <n1..2> <d1..n>`  | Raster graphics transfer (PT-Series)                     |
 | `w <c> <n> <d1..n>`  | Two-color raster graphics transfer (QL-800/810W/820NWB)  |
-| `<1B> i X G          | Query extended printer information                       |
+| `<1B> i X G`         | Query extended printer information                       |
 
 
 
