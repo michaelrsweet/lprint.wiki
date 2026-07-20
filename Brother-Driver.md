@@ -377,3 +377,61 @@ This causes the printer to return extended information in what looks like an ASC
 Like the query status command, a few empty reads usually happen before actual data is returned. Since the data is too big to fit in a single USB transfer, it will be spread over multiple reads. There does not seem to be a clear end of response marker, but it seems that all responses will be filled USB packets (64-byte chunks for the PT-E550W) except for the last read, which can be shorter. It probably also works to read until an empty read happens.
 
 This command is not documented, but has been observed running the Brother PTouch Editor 5.x software, which sends the command to the printer on startup.
+
+As an example, the PT-E550W (with 12mm tape loaded) sends the following response (preceded by a single packet that contains two bytes "DAD3":
+
+```
+<<PRINTER CONFIGURATION>>
+[Printer]
+FormVer =1.00
+Printer =PT-E550W
+PrintID =6430
+SerialNo=REDACTED
+ProgVer =V1.27
+BootVer =V1.00
+FontVer =V1.00
+SymVer  =V1.00
+EromVer =V0.020
+PV      =    9,999,999
+PN      =       90,000
+GN      =       90,000
+FP      =       90,000
+CW      =       90,000
+CF      =       90,000
+PP      =       90,000
+PD      =       90,000
+MC      =       90,000
+MN      =       90,000
+CC      =       60,000
+HC      =       60,000
+
+[Printer Settings]
+Auto Power Off =30Minute(s)
+
+[File Memory]
+Available =19836char
+Files     = 1/99
+
+[Transferred Memory]
+Available  =6.0MB
+Templates  = 0/99
+Symbols    = 0/99
+Database   = 0/99
+
+[Network Cofiguration]
+WLAN Mode       =Direct Mode
+ConnectDevice   =Auto
+SSID/NetWorkKey =Static
+WLAN IP Address =0.0.0.0
+WLAN MAC Address=AC-50-DE-REDACTED
+WLAN NAME(SSID) =REDACTED
+WFD IP Address  =192.168.118.1
+WFD MAC Address =AE-50-DE-REDACTED
+WFD NAME(SSID)  =DIRECT-brPT-E550WREDACTED
+```
+
+This output was generated from a USBPcap wireshark dump, exported to JSON and parsed with:
+
+```
+❯ cat status.json |jq --raw-output '.[] | ._source | .layers | ."usb.capdata"' | grep -v null | sed 's/://g' | xxd -r -p
+```
